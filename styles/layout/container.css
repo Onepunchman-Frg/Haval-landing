@@ -1,0 +1,30 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+.wrapper {
+    min-width: 320px;
+    overflow-x: hidden;
+}
+
+.bp {
+    padding-inline: 12px;
+    width: 100%;
+}
+
+.bw {
+    max-width: 1140px;
+    margin-inline: auto;
+}
+.main__inner.bw {
+    max-width: 1151px;
+}
+
+
+@media (max-width: 639.99px) {
+    .bp {
+        padding-inline: 8px;
+    }
+}

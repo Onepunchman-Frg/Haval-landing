@@ -1,0 +1,122 @@
+@import url('layout/container.css');
+@import url('ui/buttons.css');
+@import url('ui/form.css');
+@import url('components/header.css');
+@import url('components/banner.css');
+@import url('components/timer-block.css');
+@import url('components/lot.css');
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Haval, Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.4;
+    color: var(--text-color);
+    background: var(--bg-color);
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    vertical-align: middle;
+}
+
+button {
+    font-family: inherit;
+}
+
+h1 {
+    margin: 0;
+    padding: 0;
+}
+
+.icon {
+    display: block;
+    width: 100%;
+    height: 100%;
+    fill: currentColor;
+}
+
+.main {
+    background: var(--bg-color);
+    padding-bottom: 60px;
+}
+
+
+.chat-widget {
+    position: fixed;
+    left: 50px;
+    bottom: 220px;
+    z-index: 50;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: var(--bg-color-dark);
+    transition: transform 0.2s, background 0.2s;
+}
+.chat-widget:hover {
+    transform: scale(1.05);
+    background: #222;
+}
+.chat-widget svg {
+    width: 24px;
+    height: 24px;
+    fill: var(--icon-color-on-black);
+}
+
+.chat-widget::after {
+  content: '';
+  position: absolute;
+  border: 7px solid rgba(0, 0, 0, 0.3);
+  left: -6px;
+  right: -6px;
+  top: -6px;
+  bottom: -6px;
+  opacity: 0;
+  border-radius: 50%;
+  animation: pulse 2.5s linear infinite;
+}
+
+@media (max-width: 1023.99px) {
+    .chat-widget {
+        bottom: 80px;
+    }
+}
+
+@media (max-width: 639.99px) {
+    .chat-widget {
+        left: 12px;
+        bottom: 60px;
+        width: 44px;
+        height: 44px;
+    }
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.2);
+    opacity: 0;
+  }
+}

@@ -1,0 +1,82 @@
+.button-type {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 21px 20px;
+    border: none;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 19px;
+    text-align: center;
+    text-decoration: none;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s, border-color 0.2s, opacity 0.2s;
+}
+
+.button-type-1 {
+    background: var(--button-1-bg);
+    color: var(--button-1-color);
+}
+
+.button-type-1:hover {
+    background: var(--button-1-bg-hover);
+    color: var(--button-1-color-hover);
+    opacity: 0.92;
+}
+
+.button-type-2 {
+    background: var(--button-2-bg);
+    color: var(--button-2-color);
+}
+
+.button-type-2:hover {
+    background: var(--button-2-bg-hover);
+    color: var(--button-2-color-hover);
+}
+
+.button-type-3 {
+    background: var(--button-3-bg);
+    color: var(--button-3-color);
+    box-shadow: inset 0 0 0 1px var(--button-3-border);
+}
+
+.button-type-3:hover {
+    background: var(--button-3-bg-hover);
+    color: var(--button-3-color-hover);
+    box-shadow: inset 0 0 0 1px var(--button-3-border-hover);
+}
+
+.button-type:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
+@media (max-width: 1023.99px) {
+    .button-type {
+        padding: 20px 18px;
+    }
+}
+
+@media (max-width: 767.99px) {
+    .button-type {
+        padding: 18px 16px;
+    }
+}
+
+@media (max-width: 639.99px) {
+    .button-type {
+        padding: 16px 14px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 479.99px) {
+    .button-type {
+        font-size: 11px;
+        padding: 13px 9px;
+    }
+}
+
